@@ -20,5 +20,5 @@ void loop() {
     Serial.print("Seconds since start: ");
     Serial.println(now/1000);
     lastPrint = now;
-  }
+  } 
 }
