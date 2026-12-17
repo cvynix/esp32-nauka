@@ -1,4 +1,0 @@
-[wokwi]
-version = 1
-firmware = 'build/lekcja1.ino.bin'
-elf = 'build/lekcja1.ino.elf'
