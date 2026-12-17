@@ -2,6 +2,8 @@ const int LED_PIN = 4;
 
 const int BUTTON_PIN = 15;
 bool ledOn = false;
+int lastButtonState = HIGH;
+
 
 void setup(){
   
@@ -14,12 +16,11 @@ void loop(){
   digitalRead(BUTTON_PIN);
   int buttonState = digitalRead(BUTTON_PIN);
 
-  if(buttonState == LOW)
+  if(buttonState == LOW && lastButtonState == HIGH)
   {
-    digitalWrite(LED_PIN,HIGH);
+    ledOn = !ledOn;
   }
-  else{
-    digitalWrite(LED_PIN,LOW);
-  }
+    digitalWrite(LED_PIN,ledOn);
+    lastButtonState = buttonState;
 
 }
